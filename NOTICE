@@ -11,16 +11,16 @@ This image distributes Redlib, an alternative private front-end to Reddit
   Fork:       https://github.com/Nachtalb/redlib
   Upstream:   https://github.com/redlib-org/redlib
   License:    GNU Affero General Public License v3.0 only (AGPL-3.0-only)
-  Image:      ghcr.io/nachtalb/redlib:sha-150cb84, pinned by digest in the
+  Image:      ghcr.io/nachtalb/redlib:2026.1123.1, pinned by digest in the
               Dockerfile, built from commit
-              150cb84ae4a9542dd9354ef7a2a893335a942fcd.
+              7a061bc8ac48f6613d2d4d78fb679e268a96358f.
 
 Corresponding Source (AGPL-3.0 sections 6 and 13)
 -------------------------------------------------
 The complete, corresponding source of the Redlib version distributed by this
 image is the fork's repository at the commit above:
 
-  https://github.com/Nachtalb/redlib/tree/150cb84ae4a9542dd9354ef7a2a893335a942fcd
+  https://github.com/Nachtalb/redlib/tree/7a061bc8ac48f6613d2d4d78fb679e268a96358f
 
 Redlib's source is not modified by this package; configuration is applied only
 via environment variables and the container entrypoint. Redlib also links to
