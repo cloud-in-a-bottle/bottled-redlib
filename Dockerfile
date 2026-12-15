@@ -16,11 +16,11 @@
 # upstream-image bug that made us build from source before
 # (redlib-org/redlib#551) does not apply to this build.
 #
-# To upgrade, pick a newer `sha-<commit>` tag from
-# https://github.com/Nachtalb/redlib/pkgs/container/redlib,
-# update the tag and the index digest below, and update the
-# commit in NOTICE.
-FROM ghcr.io/nachtalb/redlib:sha-150cb84@sha256:23b160325aa878ba25915bcecf0694beee79664474b21286101af45e3c0693d3
+# Since 2026-11-23 the fork cuts dated releases
+# (https://github.com/Nachtalb/redlib/releases).  To upgrade, pick
+# a newer release tag, update the tag and the index digest below,
+# and update the commit in NOTICE.
+FROM ghcr.io/nachtalb/redlib:2026.1123.1@sha256:ae0a3f7a7a10401848a194257832efd69b4d8240a39e6b6501f869ff071b05fd
 
 # The image runs `redlib` as uid 65532 and binds 0.0.0.0:8080.
 # It has no shell or wget; the router probes /settings over HTTP.
